@@ -6,8 +6,3 @@ Simulação de atendimento bancário com duas filas estáticas circulares (`t_qu
 * Nome: Dayani de Jesus - SC3046761
 * Nome: Laura Valim - SC3046605
 * Nome: Weslley Viana - SC3039757
-
-## ⚙️ Compilação e execução
-Para compilar o projeto utilizando o `Makefile`:
-```bash
-make
