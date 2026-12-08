@@ -1,4 +1,4 @@
-# Trabalho Prático 04 - Fila do banco (Estrutura de Dados)
+# Trabalho Prático 03 - Fila do banco (Estrutura de Dados)
 
 Simulação de atendimento bancário com duas filas estáticas circulares (`t_queue`) — uma para clientes prioritários (`p`) e outra para o público geral (`g`) — implementada em linguagem C.
 
